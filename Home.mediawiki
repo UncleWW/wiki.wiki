@@ -1,0 +1,12 @@
+1.spring 如何解决循环依赖
+* https://zhuanlan.zhihu.com/p/84267654
+
+2.IOC的作用
+
+3.myBatis缓存
+
+4.线程池当线程来了之后是怎么进入阻塞队列的？流程是什么？如果满了怎么办？
+参考 ： https://blog.csdn.net/lchq1995/article/details/85230399
+
+***
+参考 ：https://blog.csdn.net/tomakemyself/article/details/109933823
